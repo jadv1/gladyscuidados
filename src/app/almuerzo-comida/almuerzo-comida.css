@@ -1,0 +1,91 @@
+/* Structure */
+table {
+    width: 100%;
+  }
+  
+  .fecha{
+    padding-right: 0;
+    border-right: 0.01rem solid #b8c2d3;
+  }
+
+  .mat-mdc-form-field {
+    font-size: 14px;
+    width: 100%;
+  }
+  
+  .one {
+    background-color: rgb(255, 220, 168);
+    color: rgb(0, 0, 0);
+  }
+  
+  .two {
+    background-color: rgb(188, 255, 255);
+    color: rgb(2, 2, 2);
+  }
+
+  .three {
+    background-color: rgb(249, 255, 192);
+    color: rgb(0, 0, 0);
+  }
+
+  #menu{
+    background-color: #d9ead3;
+    color: rgb(0, 0, 0);
+  }
+  
+  #fecha{
+    padding-right: 0.5em;
+    background-color: #e7c3ff;
+    color: #2b2923;
+  }
+
+  #sopas{
+    background-color: #f4cccc;
+    color: rgb(0, 0, 0);
+  }
+
+  #garnish{
+    background-color: #1155cc;
+    color: rgb(255, 255, 255);
+  }
+
+  #pprincpl{
+    background-color: #dd7e6b;
+    color: rgb(255, 255, 255);
+  }
+
+  #salad{
+    background-color: #6aa84f;
+    color: rgb(255, 255, 255);
+  }
+
+  div a{
+    margin-left: 1em;
+    margin-right: 2em;   
+  }
+
+  #buttonmenu{    
+    padding-bottom: 1em;
+  }
+
+  table{
+    padding-bottom: 30px;
+  }
+
+  mat-icon:hover {
+    cursor: pointer;
+}
+
+td{
+  padding-left: 1em;
+  padding-right: 0.1em;
+}
+
+td div{
+  border-bottom: 0.01rem solid #b8c2d3;
+  
+}
+
+.capitalize {
+  text-transform: capitalize;
+}

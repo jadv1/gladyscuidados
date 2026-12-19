@@ -1,0 +1,30 @@
+
+    
+    <title>COSAS A SABER</title>
+    
+    <script src='comida.js'></script>
+
+  
+    <header>
+      <h1>Sobre la alimentación:</h1>
+    </header>
+    <main>
+      <img src="/css/images/food.png" alt="foodJpg">
+      <section>
+        @for (regl of reglasCocina; track regl; let i = $index) {
+          <div class="bloque">
+            @if (i==0) {
+              <div class="pregunta" id="{{'preg_div'+i}}">
+                <p>{{regl}}</p>
+                <div id="note">{{licontent1}}</div>
+              </div>
+            }
+            @if (i!=0) {
+              <div class="pregunta" id="{{'preg_div'+i}}">
+                <p>{{regl}}</p>
+              </div>
+            }
+          </div>
+        }
+      </section>
+    </main>
