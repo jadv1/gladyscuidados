@@ -419,7 +419,7 @@ export class AlmuerzoComida {
     var ae = $('<a/>', {
       id: "prin", 
       text: 'IR A INICIO', 
-      href: '/index.html'}).css('margin-left', '1em').css('margin-right', '2em');
+      href: '/gladyscuidados/index.html'}).css('margin-left', '1em').css('margin-right', '2em');
       
       // var ic = $('<mat-icon/>');
       // ic.attr('aria-hidden', "false");      
